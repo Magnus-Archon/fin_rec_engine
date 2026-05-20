@@ -1,0 +1,85 @@
+{
+  "version": "2.0.0",
+  "n_products": 20,
+  "feature_names": [
+    "risk_score",
+    "expected_return",
+    "min_investment_log",
+    "tenor_log",
+    "regulated",
+    "tax_exempt",
+    "liquidity_score",
+    "is_usd",
+    "is_ngn",
+    "cat_fixed_income",
+    "cat_equity",
+    "cat_fund",
+    "cat_real_estate",
+    "cat_alternative",
+    "cat_savings",
+    "cat_retirement",
+    "cat_credit",
+    "risk_level_num"
+  ],
+  "macro_regime": "high_inflation",
+  "ng_mpr_pct": 27.5,
+  "ng_inflation_pct": 24.48,
+  "ng_fx_usd_ngn": 1580,
+  "feedback_db": "C:\\Users\\Dell\\fin_rec_engine\\data\\feedback\\interactions.db",
+  "models": {
+    "content_based": "rule-enhanced cosine similarity",
+    "collaborative": "TruncatedSVD (on user interaction data)",
+    "macro_context": "real macro signal adjuster (CBN/NBS data)",
+    "hybrid_blend": "0.55 content + 0.25 macro + 0.20 collab"
+  },
+  "income_levels": [
+    "lower",
+    "lower_middle",
+    "middle",
+    "upper_middle",
+    "high",
+    "ultra_high"
+  ],
+  "risk_profiles": [
+    "conservative",
+    "moderate",
+    "aggressive"
+  ],
+  "goals": [
+    "capital_preservation",
+    "emergency_fund",
+    "short_term_savings",
+    "medium_term_savings",
+    "long_term_savings",
+    "retirement",
+    "wealth_building",
+    "high_growth",
+    "fx_hedge",
+    "dividend_income",
+    "business_growth",
+    "working_capital",
+    "impact_investing",
+    "portfolio_diversification",
+    "tax_efficiency",
+    "goal_based_saving",
+    "passive_income",
+    "real_estate_exposure",
+    "yield_enhancement",
+    "liquidity_management",
+    "financial_inclusion",
+    "wealth_preservation",
+    "homeland_investment",
+    "speculation"
+  ],
+  "horizons": [
+    "short_term",
+    "medium_term",
+    "long_term"
+  ],
+  "user_types": [
+    "individual",
+    "sme",
+    "corporate",
+    "institutional"
+  ]
+}
